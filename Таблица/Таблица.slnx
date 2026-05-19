@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Таблица/Таблица.vcxproj" Id="0629db4d-ab08-46cb-b355-5ab4d645fba4" />
+</Solution>
